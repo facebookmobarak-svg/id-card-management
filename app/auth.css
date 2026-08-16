@@ -1,0 +1,13 @@
+.loginModal{width:min(460px,100%)}
+.authTabs{display:grid;grid-template-columns:1fr 1fr;background:#f2f5fa;border-radius:11px;padding:4px;margin:0 42px 20px 0}
+.authTabs button{border:0;background:transparent;color:#64748b;padding:9px;border-radius:8px;font-weight:750}
+.authTabs button.active{background:#fff;color:#6825d1;box-shadow:0 2px 7px #17255414}
+.authMessage{background:#fff2f3;border:1px solid #ffd4d9;color:#b52c40;border-radius:9px;padding:10px 12px;margin-bottom:12px;font-size:11px}
+.authLink{border:0;background:transparent;color:#6d28d9;font-size:11px;font-weight:750;padding:6px}
+.accountAvatar{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#ede4ff;color:#6724d3;font-weight:900;font-size:22px;margin-bottom:12px}
+.logoutButton{width:100%}
+.googleLogin{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #d9e1ec;border-radius:10px;padding:11px 14px;margin-bottom:14px;background:#fff;color:#26364d;text-decoration:none;font-size:12px;font-weight:750}
+.googleLogin:hover{background:#f8faff;border-color:#c6d1df}
+.googleLogin span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 0 50%,#fbbc05 0 75%,#ea4335 0);color:#fff;font-family:Arial,sans-serif;font-weight:900}
+.authDivider{display:flex;align-items:center;gap:10px;color:#8a96a8;font-size:9px;margin-bottom:14px}
+.authDivider:before,.authDivider:after{content:"";height:1px;background:#e5eaf1;flex:1}
